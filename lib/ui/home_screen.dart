@@ -113,7 +113,12 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
     );
     if (ok == true) {
-      await storage!.delete(r);
+      try {
+        await storage!.delete(r);
+        if (mounted) ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Report deleted')));
+      } catch (e) {
+        if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Could not delete: $e')));
+      }
       _load();
     }
   }
@@ -161,13 +166,18 @@ class _HomeScreenState extends State<HomeScreen> {
                         subtitle: Text('${r.type.label} · ${r.deficiencies.length} deficiencies · '
                             '$done checklist answers · edited ${DateFormat('yyyy-MM-dd HH:mm').format(r.updatedAt)}'),
                         onTap: () => _open(r),
-                        trailing: PopupMenuButton<String>(
-                          onSelected: (v) => v == 'share' ? _share(r) : _delete(r),
-                          itemBuilder: (_) => const [
-                            PopupMenuItem(value: 'share', child: Text('Send to OneDrive / share')),
-                            PopupMenuItem(value: 'delete', child: Text('Delete')),
-                          ],
-                        ),
+                        trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+                          IconButton(
+                            tooltip: 'Send to OneDrive / share',
+                            icon: const Icon(Icons.cloud_upload_outlined),
+                            onPressed: () => _share(r),
+                          ),
+                          IconButton(
+                            tooltip: 'Delete report',
+                            icon: const Icon(Icons.delete_outline),
+                            onPressed: () => _delete(r),
+                          ),
+                        ]),
                       ),
                     );
                   },

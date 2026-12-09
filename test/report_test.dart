@@ -9,6 +9,7 @@ import 'package:tower_inspect/models/tower_type.dart';
 import 'package:tower_inspect/services/calc.dart';
 import 'package:tower_inspect/services/numbering.dart';
 import 'package:tower_inspect/services/pdf_report.dart';
+import 'package:tower_inspect/services/storage.dart';
 import 'ralston_sample.dart';
 
 PdfAssets loadAssets() {
@@ -53,6 +54,17 @@ void main() {
     final r = ralston(photos: ['photos/a.jpg']);
     final back = Report.fromJson(jsonDecode(jsonEncode(r.toJson())));
     expect(back.toJson(), r.toJson());
+  });
+
+  test('delete removes a report even with a save still running', () async {
+    final st = Storage.at('${Directory.systemTemp.path}/tower-del-${DateTime.now().microsecondsSinceEpoch}');
+    final r = st.create(TowerType.guyed);
+    await st.save(r);
+    st.save(r); // not awaited, as when the editor closes
+    await st.delete(r);
+    await Future.delayed(const Duration(milliseconds: 200));
+    expect(await st.list(), isEmpty);
+    expect(st.dirOf(r.id).existsSync(), isFalse);
   });
 
   test('builds the PDF for every tower type', () async {

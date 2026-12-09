@@ -13,6 +13,8 @@ import '../data/photo_slots.dart';
 
 const uuid = Uuid();
 
+bool get isMobilePlatform => Platform.isAndroid || Platform.isIOS;
+
 /// Each report lives in its own folder: report.json + photos/.
 /// To move a report between the tablet and the PC it is packed into one
 /// ".tower" file (a zip) that is shared to OneDrive.
@@ -23,10 +25,51 @@ class Storage {
   static Storage? _instance;
   static Future<Storage> instance() async {
     if (_instance != null) return _instance!;
-    final docs = await getApplicationDocumentsDirectory();
+    // App support folder (AppData on Windows), not Documents, which is often
+    // synced by OneDrive and can lock files.
+    final docs = isMobilePlatform ? await getApplicationDocumentsDirectory() : await getApplicationSupportDirectory();
     final root = Directory('${docs.path}${Platform.pathSeparator}TowerInspect${Platform.pathSeparator}reports');
     await root.create(recursive: true);
-    return _instance = Storage._(root);
+    final st = _instance = Storage._(root);
+    await st._migrateFromDocuments(docs);
+    st.cleanUp();
+    return st;
+  }
+
+  /// The first Windows build kept reports in Documents. Move them once.
+  Future<void> _migrateFromDocuments(Directory current) async {
+    if (isMobilePlatform) return;
+    final docs = await getApplicationDocumentsDirectory();
+    final old = Directory('${docs.path}${Platform.pathSeparator}TowerInspect${Platform.pathSeparator}reports');
+    if (old.path == root.path || !await old.exists()) return;
+    await for (final e in old.list()) {
+      if (e is! Directory) continue;
+      final name = e.uri.pathSegments.where((x) => x.isNotEmpty).last;
+      final target = Directory('${root.path}${Platform.pathSeparator}$name');
+      if (await target.exists()) continue;
+      try {
+        await e.rename(target.path);
+      } catch (_) {
+        await _copyDir(e, target);
+        try {
+          await e.delete(recursive: true);
+        } catch (_) {}
+      }
+    }
+  }
+
+  static Future<void> _copyDir(Directory from, Directory to) async {
+    await to.create(recursive: true);
+    await for (final f in from.list(recursive: true)) {
+      final rel = f.path.substring(from.path.length + 1);
+      if (f is Directory) {
+        await Directory('${to.path}${Platform.pathSeparator}$rel').create(recursive: true);
+      } else if (f is File) {
+        final t = File('${to.path}${Platform.pathSeparator}$rel');
+        await t.parent.create(recursive: true);
+        await f.copy(t.path);
+      }
+    }
   }
 
   /// For tests: use a custom folder.
@@ -51,7 +94,14 @@ class Storage {
     return r;
   }
 
-  Future<void> save(Report r) async {
+  Future<void> _pending = Future.value();
+
+  /// Saves run one after the other, and delete waits for them, so a save that
+  /// finishes late can never bring a deleted report back.
+  Future<void> save(Report r) => _pending = _pending.then((_) => _save(r), onError: (_) => _save(r));
+
+  Future<void> _save(Report r) async {
+    if (_deleted.contains(r.id)) return;
     r.updatedAt = DateTime.now();
     final d = dirOf(r.id);
     await Directory('${d.path}/photos').create(recursive: true);
@@ -76,9 +126,42 @@ class Storage {
     return out;
   }
 
+  /// Deletes a report. report.json goes first, so the report leaves the list
+  /// even if Windows or a sync tool holds one of its photos open for a moment.
+  final _deleted = <String>{};
+
   Future<void> delete(Report r) async {
+    _deleted.add(r.id);
+    try {
+      await _pending;
+    } catch (_) {}
     final d = dirOf(r.id);
-    if (await d.exists()) await d.delete(recursive: true);
+    if (!await d.exists()) return;
+    final json = File('${d.path}/report.json');
+    Object? last;
+    for (var attempt = 0; attempt < 5; attempt++) {
+      try {
+        if (await json.exists()) await json.delete();
+        await d.delete(recursive: true);
+        return;
+      } catch (e) {
+        last = e;
+        await Future.delayed(Duration(milliseconds: 300 * (attempt + 1)));
+      }
+    }
+    // The report is already gone from the list; leftover photos are cleaned next start.
+    if (await json.exists()) throw last ?? Exception('Could not delete the report');
+  }
+
+  /// Removes folders of deleted reports whose photos could not be removed at the time.
+  Future<void> cleanUp() async {
+    await for (final e in root.list()) {
+      if (e is Directory && !await File('${e.path}/report.json').exists()) {
+        try {
+          await e.delete(recursive: true);
+        } catch (_) {}
+      }
+    }
   }
 
   /// Copies a photo into the report, fixing rotation and limiting its size,
@@ -125,6 +208,7 @@ class Storage {
     final jsonFile = archive.findFile('report.json');
     if (jsonFile == null) throw const FormatException('Not a report file (report.json missing).');
     final r = Report.fromJson(jsonDecode(utf8.decode(jsonFile.content as List<int>)));
+    _deleted.remove(r.id);
     final d = dirOf(r.id);
     if (await d.exists()) await d.delete(recursive: true);
     for (final f in archive.files) {
