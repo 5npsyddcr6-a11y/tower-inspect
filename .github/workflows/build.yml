@@ -47,7 +47,32 @@ jobs:
           channel: stable
           cache: true
       - run: flutter build windows --release
+      - name: Zip the Windows app
+        shell: pwsh
+        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath TowerInspect-Windows.zip
       - uses: actions/upload-artifact@v4
         with:
           name: TowerInspect-windows
-          path: build/windows/x64/runner/Release/
+          path: TowerInspect-Windows.zip
+
+  release:
+    needs: [android, windows]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+      - name: Rename the Android app
+        run: mv out/TowerInspect-android/app-release.apk out/TowerInspect-Android.apk
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Tower Inspect build ${{ github.run_number }}
+          body: |
+            Windows: download TowerInspect-Windows.zip, unzip it to a folder, run tower_inspect.exe.
+            Android tablet: download TowerInspect-Android.apk on the tablet and open it.
+          files: |
+            out/TowerInspect-Android.apk
+            out/TowerInspect-windows/TowerInspect-Windows.zip
