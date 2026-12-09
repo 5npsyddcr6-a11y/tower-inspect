@@ -113,7 +113,8 @@ class PhotosSection extends StatelessWidget {
         const Spacer(),
         TextButton.icon(
           onPressed: () async {
-            for (final b in await pickPhotos(context)) {
+            final picked = await pickPhotos(context);
+            for (final b in picked) {
               r.loadingPages.add(await ctl.addPhotoBytes(b));
             }
             ctl.changed();

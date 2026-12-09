@@ -65,7 +65,7 @@ void main() {
       final r = ralston(photos: photos)..type = t;
       final bytes = await ReportPdf(r, loadAssets(), load).build();
       expect(bytes.length, greaterThan(10000));
-      File('/tmp/pdfs/out-${t.name}.pdf').writeAsBytesSync(bytes);
+      File('${Directory.systemTemp.path}/tower-out-${t.name}.pdf').writeAsBytesSync(bytes);
     }
   });
 }
