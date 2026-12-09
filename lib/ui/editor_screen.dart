@@ -7,6 +7,7 @@ import 'checklist_section.dart';
 import 'controller.dart';
 import 'deficiency_section.dart';
 import 'home_screen.dart';
+import 'import_screen.dart';
 import 'info_section.dart';
 import 'measurements_section.dart';
 import 'photos_section.dart';
@@ -78,6 +79,29 @@ class _EditorScreenState extends State<EditorScreen> {
                 ),
               ]),
               actions: [
+                PopupMenuButton<bool>(
+                  tooltip: 'Fill from a document',
+                  icon: const Icon(Icons.document_scanner),
+                  onSelected: (ai) => importFromFile(context, ctl, forceAi: ai),
+                  itemBuilder: (_) => const [
+                    PopupMenuItem(
+                      value: false,
+                      child: ListTile(
+                        leading: Icon(Icons.description),
+                        title: Text('Fill from a PDF or photo'),
+                        subtitle: Text('Last year\'s report is read offline'),
+                      ),
+                    ),
+                    PopupMenuItem(
+                      value: true,
+                      child: ListTile(
+                        leading: Icon(Icons.auto_awesome),
+                        title: Text('Read with Claude AI'),
+                        subtitle: Text('Drawings, profiles, scans, ID tags'),
+                      ),
+                    ),
+                  ],
+                ),
                 IconButton(
                   tooltip: 'Send to OneDrive / share',
                   icon: const Icon(Icons.cloud_upload),

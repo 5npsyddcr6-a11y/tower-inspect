@@ -1,0 +1,668 @@
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Structure type: Monopole
+CSA Tower Inspection & Maintenance 2026
+Inspection date: April 7, 2026
+Report date: June 23, 2026
+3650 boul. L-P Normand, Suite 200
+Trois-Rivières (QC) G9B 0G2
+www.medesa.ca
+Project no : 8268001
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa
+Prepared by: ________________________________
+Michael Blanchette, Quality Control Assistant.
+Approved by: ________________________________
+Jean-Philippe Guérin, ing. n° OIQ 5069256
+3650, boul. L-P.-Normand
+Trois-Rivières (Québec) G9B 0G2
+www.medesa.ca
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa
+CONTENT TABLE
+Scope of work.....................................................................................................................................1
+Limitation ...........................................................................................................................................1
+Reference documents and drawings..................................................................................................1
+Inspection data...................................................................................................................................1
+General site information....................................................................................................................2
+Tower loading.....................................................................................................................................3
+Criteria and requirements..................................................................................................................3
+Deficiency list .....................................................................................................................................4
+Deficiency photos...............................................................................................................................6
+Site photos ...................................................................................................................................... 10
+Structural verticality and twist / guy wire tension (if applicable)................................................... 26
+Report – Verticality ......................................................................................................................... 27
+Appendix 1 – Tower loading
+Appendix 2 – List of Inspected items
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 1
+SCOPE OF WORK
+was mandated by to carry out a maintenance inspection of the
+telecommunications installations at Telus site PQ000030 St-Léonard - Grandes-Prairies/Viau. This
+inspection consists primarily of a visual review of the structures and installations specific to the
+site. This document presents the verifications and observations recorded during the inspection visit
+and provides an assessment of the site’s condition. In addition, it outlines the required actions to
+correct the identified deficiencies and bring the installations into compliance with applicable
+standards.
+LIMITATION
+However, this report must under no circumstances be considered as a guarantee of the structural
+integrity of the inspected structures and does not, in any way, constitute a verification of their
+design. Responsibility for the design and structural integrity rests with the design engineer and/or
+the engineer responsible for the most recent structural analysis.
+REFERENCE DOCUMENTS AND DRAWINGS
+The documents and drawings used as references to carry out the maintenance inspection are listed
+below:
+- Document : PQ0030 plans finaux Pinargon.pdf
+- By: Pinargon
+Dated: November 11th
+2014
+INSPECTION DATA
+INSPECTION
+Inspection date: April 7, 2026
+Inspectors: Jonathan David
+Julos Rodrigue
+CLIMATIC CONDITIONS
+Temperature: 2 °C
+Wind (Speed and direction): 10 km/h, North-East
+Weather condition: Mixed sky
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 2
+GENERAL SITE INFORMATION
+The following table presents the general characteristics of the inspected site. It provides a brief
+description of the installations.
+SITE INFORMATION
+SITE COORDINATES
+Site code: PQ000030 Latitude: 45.352010
+Site name: St-Léonard - Grandes-Prairies/Viau Longitude: -73.370180
+Site address: 4840B blvd Des Grandes Prairies, Elevation (MSL): 36.0m
+St-Leonard, QC
+STRUCTURE INFORMATION
+Manufacturer: Westower Construction Year: 2001
+Structure type: Monopole Structure height: 30.50 m
+Cross section: Circular Top diameter: 914 mm
+Construction type: Bolted flanges Bottom diameter: 1219 mm
+Anti-climb: No
+Fall arrest Type: Cougar rail Compound fence: Yes
+SHELTER INFORMATION
+Shelter type : -
+Manufacturer: - Generator: Cummins
+Shelter size: - AC manufacturer: Bard
+Power plant model Current load Battery Type
+# of
+batteries
+Year
+Alpha 180.33 Fahrenheit HT170ET 12 2022
+TOWER LIGHTING SYSTEM
+Elevation Light type Vendor Model
+- - - -
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 3
+TOWER LOADING
+A field survey of the tower loading was conducted on site to validate and update the list of antennas
+installed on the tower. Accordingly, the table in appendix 1 lists the antennas and transmission
+lines recorded during the inspection visit.
+CRITERIA AND REQUIREMENTS
+All inspection work and verifications related to this project were carried out in accordance with the
+requirements of CAN/CSA S37-24, standards, the recommendations of the various
+equipment manufacturers, and generally accepted industry practices.
+Following the correction of the identified deficiencies by the contractor, certifies that
+the inspected site meets the specified requirements.
+The items verified during the inspection visit are compiled in a checklist provided in Appendix 2.
+This checklist corresponds to the inspection form used on site to assess the condition of the site.
+As such, it forms the basis of this report and of the inspection itself. The intervention categories
+used to classify deficiencies are defined according to the following order of priority:
+ S - Serious: Serious issue found on site during the time of inspection that need immediate
+action. This issue may cause service interruption, damage of property or pose a safety
+risk if not resolved immediately.
+ R - Repaired: Repair - adjustment executed and fixed within the CSA inspection (no
+further action required)
+ A - Immediate: Safety issues are deemed Priority A. Equipment/installation condition
+does not meet current code requirements. Due to the nature of the
+equipment/installation repair work is required shortly.
+ B - Near-Term: Equipment/installation condition does not meet current code
+requirements but not priority. The condition of the equipment/installation warrants a
+near-term review and repair of the condition identified at the time of inspection. It is
+recommended that the condition be addressed, reviewed or repaired within XX TIME to
+minimize the risk of further deterioration to the site.
+ C - Low: Equipment/Installation condition does meet current S37-24 requirements. The
+condition of the equipment/installation warrants monitoring and/or repair as part of a
+regular maintenance program. It is recommended that the condition be addressed,
+reviewed, or repaired before the next CSA inspection.
+ D - Monitoring: condition that requires monitoring – No Action (Ex. Minor misalignment,
+corrosion, fencing, minor deterioration of grout, etc.) and to be re-evaluated next CSA
+inspection.
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 4
+DEFICIENCY LIST
+N°
+Priority
+Critical (S)
+Repaired (R)
+Major (A)
+Minor (B,C,D)
+Description Recommendation
+#
+Photos
+1.0 Road/access
+No deficiency for this category.
+2.0 Site Condition
+2.2 C Materials left in the shelter.
+Remove materials and dispose
+accordingly.
+1
+2
+3.0 Electrical Line
+3.2.1 C
+Generator panel shows signs of
+corrosion.
+Repair or replace corroded
+components.
+3
+3.2.2 C
+DC box at 28.0m is not properly sealed
+using ty-wraps.
+Add screws to prevent water ingress. 4
+4.0 TX Lines (Waveguide – Cable)
+4.1 C
+Unused / cut transmission lines still in
+place in the shelter.
+Remove all unused or cut
+transmission lines if no future use is
+planned.
+5
+4.8 C
+Slack coil at 29.0m on sector 1 and 2 are
+not secured with metal clips.
+Secure coil using two metal clips;
+remove zip ties if present.
+6
+7
+5.0 Signage/Lighting
+No deficiency for this category.
+6.0 Base Structure/Foundation/Concrete
+No deficiency for this category.
+7.0 Anchors (Bar, Bolt, Dowel, Rod, etc.)
+No deficiency for this category.
+8.0 Shelter/Building
+8.2.1 C PVC conduit in shelter shows gaps. Repair or replace conduit seal. 8
+8.2.2 C
+Cable entry at 28.0m shows
+deterioration.
+Seal entry port to prevent water
+penetration.
+9
+8.2.3 C Cable entry port at 27.0m is not sealed.
+Seal entry port to prevent water
+penetration.
+10
+8.10 C Shelter floor tiles show damage.
+Repair damaged floor section and
+restore safe surface.
+11
+8.13.1 C Fire extinguisher past inspection date.
+Inspect or replace the fire
+extinguisher.
+12
+8.13.2 C First aid kit is missing its tag.
+Inspect / replace expired or missing
+components
+13
+9.0 Tower
+9.1 D
+Tower verticality does not meet CSA
+S37-24 tolerances.
+We consider the condition
+acceptable; however, we recommend
+monitoring it during the next
+inspection.
+-
+10.0 Grounding
+No deficiency for this category.
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 5
+N°
+Priority
+Critical (S)
+Repaired (R)
+Major (A)
+Minor (B,C,D)
+Description Recommendation
+#
+Photos
+11.0 Antennas
+11.3 C
+850/900 Antenna threaded rods at
+29.0m shows corrosion.
+Clean, repair or replace corroded
+hardware.
+14
+15
+12.0 Equipment
+No deficiency for this category.
+13.0 Fall arrest/Guy assembly
+No deficiency for this category.
+14.0 Other
+No deficiency for this category.
+Legend: No deficiencies or not applicable to this project.
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 6
+DEFICIENCY PHOTOS
+Photo 1 - Deficiency 2.2 Photo 2 - Deficiency 2.2
+Photo 3 - Deficiency 3.2.1 Photo 4 - Deficiency 3.2.2
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 7
+DEFICIENCY PHOTOS
+Photo 5 - Deficiency 4.1 Photo 6 - Deficiency 4.8
+Photo 7 - Deficiency 4.8 Photo 8 - Deficiency 8.2.1
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 8
+DEFICIENCY PHOTOS
+Photo 9 - Deficiency 8.2.2 Photo 10 - Deficiency 8.2.3
+Photo 11 - Deficiency 8.10 Photo 12 - Deficiency 8.13.1
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 9
+DEFICIENCY PHOTOS
+Photo 13 - Deficiency 8.13.2 Photo 14 - Deficiency 11.3
+Photo 15 - Deficiency 11.3
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 10
+SITE PHOTOS
+Site layout
+Front elevation
+Site layout
+Right elevation
+Site layout
+Left elevation
+Site layout
+Back elevation
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 11
+SITE PHOTOS
+Site layout
+Top view
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 12
+SITE PHOTOS
+Tower profile
+Azimuth 1
+Tower profile
+Azimuth 2
+Tower profile
+Azimuth 3
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 13
+SITE PHOTOS
+Shelter
+Front elevation
+Shelter
+Right elevation
+Shelter
+Left and back elevation
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 14
+SITE PHOTOS
+Shelter
+Roof
+AC unit
+Power plant Battery rack
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 15
+SITE PHOTOS
+Power line
+Generator Access road
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 16
+SITE PHOTOS
+Shelter
+Foundation
+Waveguide bridge
+Foundation
+Tower
+Foundation
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 17
+SITE PHOTOS
+Entry ports
+Inside view
+Entry ports
+Outside view
+Waveguide bridge
+(1/2)
+Waveguide bridge
+(2/2)
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 18
+SITE PHOTOS
+Entry ports - Outside view
+Base of the monopole
+Entry ports - Inside view
+Base of the monopole
+Entry ports
+Top of the Monopole
+Entry ports
+Top of the Monopole
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 19
+SITE PHOTOS
+Tx lines distribution
+Ladder and fall arrest system
+Base of the monopole
+Ladder and fall arrest system
+Top of the monopole
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 20
+SITE PHOTOS
+Antennas support
+Azimuth 1
+Antennas support
+Azimuth 2
+Antennas support
+Azimuth 3
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 21
+SITE PHOTOS
+Antenna Antenna
+Antenna Antenna
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 22
+SITE PHOTOS
+Antenna Antenna
+Antenna Antenna
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 23
+SITE PHOTOS
+Lightning rod
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 24
+SITE PHOTOS
+Monopole
+Base plate – Photo 1
+Monopole
+Base plate – Photo 2
+Splice # 1 – Photo 1
+El: 12.20m
+Splice # 1 – Photo 2
+El: 12.20m
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 25
+SITE PHOTOS
+Tower reinforcing
+El: 0.000m
+Tower reinforcing
+El: 0.000m
+Tower reinforcing
+El: 0.000m
+Tower reinforcing
+El: 0.000m
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 26
+STRUCTURAL VERTICALITY AND TWIST / GUY WIRE TENSION (IF
+APPLICABLE)
+Measurements taken on site using a theodolite made it possible to determine the tower’s
+verticality and twist at various elevations. In addition, the tension of the guy wires was evaluated
+using the oscillation method. The measured values and the applicable criteria are presented in this
+section of the report.
+TOWER ORIENTATION
+Azimuth 1: 30° Azimuth 2: 120°
+STRUCTURAL VERTICALITY
+The following table presents the values obtained on site during the verification of the tower’s
+verticality, compared with the requirements of the CAN/CSA S37-24 standard.
+According to the standard, the deviation of the vertical axis between two elevations of the
+structure must not exceed 1 in 200 (H:V).
+STRUCTURAL TWIST
+The following table presents the values obtained on site during the verification of the structure’s
+torsion, compared with the requirements of the CAN/CSA S37-24 standard.
+According to the standard, the horizontal torsion between two elevations must not exceed 0.5° per
+3 m interval. In addition, the maximum torsion for the entire structure must be less than or equal
+to 5.0°. Measured torsion angles are considered positive in the clockwise direction.
+GUY WIRE TENSION (IF APPLICABLE)
+The following table presents the values obtained on site during the verification of the tower’s guy
+wire tensions, compared with the requirements of the CAN/CSA S37-24 standard.
+According to the standard, the tensions of new guy wires must fall within a range of -5% to +15%
+of the initial anchor tension corrected for ambient temperature, while the tensions of existing guy
+wires must fall within a range of -10% to +10% of the initial anchor tension corrected for ambient
+temperature.
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa Page | 27
+REPORT – VERTICALITY
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa
+Appendix 1
+Tower loading
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa
+Appendix 2
+Inspection checklist
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa
+MAINTENANCE INSPECTION CHECKLIST
+Item 1. Road / Access Sat Insat N/A Obs
+1.1 Check vegetation growth that impact tower functionality, access or compound area. X
+1.2 Access road in good condition. X
+1.3 Adequate drainage and erosion control have been provided. X
+1.4 Is there an anti-climb (locked climbing barrier) on the tower? X
+1.5
+Check the condition of security padlock on any gate. Replace missing or not functioning padlock and
+inform client for new code.
+X
+1.6 For site with helipad access, perform helipad inspection. X
+Item 2. Site Condition Sat Insat N/A Obs
+2.1 Check for any roof leaking, tearing of roof membrane. Report immediately. (Rooftop) X
+2.2 Complete a general site review and site clean up. Note any concerns about site cleanliness. X
+2.3 Check, tighten and repair loose barbed wire and barbed wire brackets. Take note of unrepaired items. X
+2.4 Align sagging gates and adjust latches if possible. X
+2.5
+Check compound and anchor fences for any damage or signs of vandalism. Any damage should be
+patched temporarily.
+X
+2.6 Check for debris and blocked drain inside monopole at base. If possible, clean debris and clear drains. X
+2.7 All temporary structures, rubbish and construction materials have been removed from site. X
+2.8 Check for scratching, scoring, flaking, rusting, peeling of compound and anchor fences and hardware. X
+Item 3. Electrical Line Sat Insat N/A Obs
+3.1 Check for kinks, loose or missing supports on electrical wires. X
+3.2 Check for loose or missing junction box covers. Check for blocked drainage holes on junction boxes. X
+Item 4. TX Lines (Waveguide - Cable) Sat Insat N/A Obs
+4.1 Check for unused / cut lines still in place. X
+4.2 Check for damaged, loose or missing supports and clips. Lines supported at maximum 1m intervals. X
+4.3
+Check for physical damage on lines. Confirm that transmission lines are fully protected from falling ice
+along length of travel.
+X
+4.4 Taped connections in good condition. X
+4.5 Check for lines rubbing against structural members. X
+4.6 Check the TX lines waveguide bridge or cable tray to ensure it provides adequate protection. X
+4.7 Presence of zip ties around cable tray (rooftop) X
+4.8 Cable slack coils are secured with 2 metal clips, no zip ties. X
+4.9 Max. 8 jumpers (4 clips) on a single threaded rod. X
+4.10 Transmission lines minimum bend radius satisfied X
+4.11
+Check for scratching, scoring, flaking, rusting, peeling of waveguide bridge/cable tray, posts, shield,
+supports and accessories.
+X
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa
+Item 5. Signage / Lighting Sat Insat N/A Obs
+5.1
+Check paint for peeling, blistering, flaking, fading, oxidation and ensure that the pattern is still visually
+effective. Use TC/FAA paint tolerance chart to determine if the existing paint condition is compliant or
+not to Standard 621.
+X
+5.2 Check lamp fixtures for missing loose or broken hardware. X
+5.3 Check for broken, burned-out or missing light bulbs. X
+5.4 Check that obstruction lighting system is functional. X
+5.5 Check if a tower light photo cell is present and make note of it. X
+5.6 Check if warning signs are posted above and below climbing hazard or obstruction. X
+Item 6. Base Structure / Foundation / Concrete Sat Insat N/A Obs
+6.1 Check all visible concrete and grout for movement, cracking, spalling and deterioration. X
+6.2 Check for adequate drainage and backfill. X
+6.3 Check fence foundations for cracking, deteriorating and frost heaving. X
+Item 7. Anchors (Bar, Bolt, Dowel, Rod, Etc.) Sat Insat N/A Obs
+7.1
+Check all visible anchor shafts, guy anchor plates, tower base plate, anchor bolts for cracks, bending and
+fractures.
+X
+7.2
+Check for scratching, scoring, flaking, rusting, peeling of anchor shafts, guy anchor plates, tower base
+plate and anchor bolts.
+X
+7.3
+Check visible steel anchor shaft to ensure corrosion protection has been applied or cathodic protection
+installed on anchor shaft directly burried to the ground (anode lead is properly connected toe anchor
+shaft).
+X
+Item 8. Shelter / Building Sat Insat N/A Obs
+8.1 Check for any roof leaking or damage. Does roof require attention to prevent future deterioration? X
+8.2
+Check the condition of transmission lines/any other conduits entry ports. Verify and seal any potential
+gap that can allow water penetration.
+X
+8.3 Check shelter cladding for damage, vandalism and potential water entry point. X
+8.4 Check and note any water penetration marks or leak damage inside shelter. X
+8.5 Check door weather stripping to ensure it properly seals the door. X
+8.6 Check for any open space or enclosure under shelter to ensure no possible rodent access. X
+8.7 Check if shelter or site steps are installed in a safe and secure manner. X
+8.8 Check shelter/cabinet lighting, including emergency lighting. X
+8.9 Air conditioning unit visibly working properly and in good condition. X
+8.10 Verify shelter floor for damage. X
+8.11 Check power plant and battery status. Report any leaking batteries or anything unsafe. X
+8.12 Check for scratching, scoring, flaking, rusting, peeling of equipment shelter frame and door steps. X
+8.13 Verify if safety items in shelter (Eye wash station, fire extinguisher, etc.) are missing or expired. X
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa
+Item 9. Tower Sat Insat N/A Obs
+9.1 Alignment - to meet CSA S37-24. X
+9.2 Twist - to meet CSA S37-24. X
+9.3 Guy tensions - to meet CSA 327-24. X
+9.4 Presence of ID tags on guys, including initial tension. X
+9.5 Check for any damage to structural members (bent, fractured or missing). X
+9.6 Check welding joints for fatigue or cracks. X
+9.7 Check splice, bracing, attachments, bolts connected members (random torque sampling). X
+9.8 Check to ensure bolts installed are in correct length, size and has no missing nuts and washer. X
+9.9 If applicable, perform monopole flanges inspection. Fill in the associated form. X
+9.10 Ensure a ladder is present and extends from the base to the top of the structure. X
+9.11 Check for fractured members or welds and loose or missing supports. X
+9.12 Weld on ladder, grating or handrail show signs of damage. X
+9.13
+Check ladder rung vertical spacing for compliance with CSA S37-24 (300 mm typ.). Irregular vertical
+spacing is still acceptable but needs to be identified by appropriate warning signs.
+X
+9.14
+Check ladder rung horizontal spacing between vertical ladder rail for compliance with CSA S37-24.
+Min. of 300 mm for ladder without center mounted safety rail
+Min. of 400 mm for ladder with center mounted safety rail system
+X
+9.15 Check ladder toe and foot clearance. X
+9.16 Check ladder-climbing radius for compliance with CSA S37-24 (min. 660 mm dia.). X
+9.17
+Check for scratching, scoring, flaking, rusting, peeling of any tower structural members, mounts, ladder,
+attachments and hardware.
+X
+Item 10. Grounding Sat Insat N/A Obs
+10.1 Are all antennas and equipment grounded as required? X
+10.2 Check bus bar attachments for loose, missing or deteriorating connections. X
+10.3 Grounding kits attached to bus bars with two holes compressions lugs. X
+10.4 Taped connections/heat shrinks of grounding kits in good condition. X
+10.5 Transmission lines grounds follow smooth path downward to the ground bars. X
+10.6 Check tower base attachments for loose, missing or deteriorating connections. X
+10.7 Check guy anchor attachments for loose, missing or deteriorating connections. X
+10.8 Check shelter, waveguide bridge, cable tray and fence attachments. X
+10.9 Confirm lightning rod installation (If omni antenna present, lightning rod not required). X
+10.10
+IMPORTANT: Enter the shelter and check if the groundings are connected to main ground bus bar. If
+not, report to Terrion immediately.
+X
+Item 11. Antennas Sat Insat N/A Obs
+11.1
+Check all visible components of mountings for damage, loose or missing bolts, cracked welds, bent,
+fractured or missing members.
+X
+11.2 Check antennas for dents, holes, damaged or missing components, ripped radomes. X
+11.3 Check for scratching, scoring, flaking, rusting, peeling of antennas hardware. X
+11.4 Antennas unused ports are properly sealed. X
+11.5
+Check microwave antenna installation. Struts adequately fastened and secured. Check for any loose or
+noticeable displacements.
+X
+PQ000030 St-Léonard - Grandes-Prairies/Viau
+Project No: 8268001
+Document: PQ000030 - 2026 CSA Inspection Report - Monopole - Medesa
+Item 12. Equipments Sat Insat N/A Obs
+12.1
+Check all visible components of mountings for damage, loose or missing bolts, cracked welds, bent,
+fractured or missing members.
+X
+12.2 Check equipment for dents, holes, damaged or missing components, ripped radomes. X
+12.3 Check for scratching, scoring, flaking, rusting, peeling of equipment hardware. X
+12.4 RRUs unused ports are properly sealed. X
+Item 13. Fall Arrest / Guy Assembly Sat Insat N/A Obs
+13.1
+Is the safety climb system compliant with CSA Z259.2.4 (rail) or Z259.2.5 (cable) standard?
+(Trylon/Cougar, RAM or 3/8 cable only)
+X
+13.2 Check condition of fall arresting device. X
+13.3 Check if fall arresting system is continuous and extend from bottom to top of ladder. X
+13.4
+Verify cantilever distance at top of rail and presence of a ''stop bolt'' at top of rail to prevent trolley from
+running off the top.
+X
+13.5
+Check if fall arrest cable is properly tensioned and has no kinks. Check for running on members, missing
+standoff brackets or broken strands.
+X
+13.6 Check for slippage of guy grips. X
+13.7 Check for broken strands wires. X
+13.8 Check for loose, worn, cracked, bent or missing guy hardware components. X
+13.9
+Check turnbuckle take-up remaining for future adjustment. Note gaps in ''guy tensions field notes''.
+150 mm min. for guys 13 mm nominal diameter or less
+250 mm min. for guys of nominal diameter greater than 13 mm
+X
+13.10 Presence of ice breaker clips above guy grounding attachments. X
+13.11
+Check for scratching, scoring, flaking, rusting, peeling of fall arrest system, tower guys, hardware and
+accessories.
+X
+Item 14. Other Sat Insat N/A Obs
+14.1
+14.2
+14.3
+14.4
+14.5
+

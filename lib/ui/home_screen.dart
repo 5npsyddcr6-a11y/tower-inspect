@@ -5,6 +5,7 @@ import 'package:share_plus/share_plus.dart';
 
 import '../models/report.dart';
 import '../models/tower_type.dart';
+import '../services/settings.dart';
 import '../services/storage.dart';
 import 'editor_screen.dart';
 
@@ -91,6 +92,50 @@ class _HomeScreenState extends State<HomeScreen> {
     }
   }
 
+  Future<void> _settings() async {
+    final st = await AppSettings.instance();
+    if (!mounted) return;
+    final c = TextEditingController(text: st.claudeApiKey);
+    var hidden = true;
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, set) => AlertDialog(
+          title: const Text('Settings'),
+          content: SizedBox(
+            width: 480,
+            child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
+              const Text('Claude API key', style: TextStyle(fontWeight: FontWeight.bold)),
+              const SizedBox(height: 4),
+              const Text('Used only by "Read with Claude AI" to read drawings and other documents. '
+                  'Create a key at console.anthropic.com. Usage is billed to that account. The key stays on this device.'),
+              const SizedBox(height: 10),
+              TextField(
+                controller: c,
+                obscureText: hidden,
+                decoration: InputDecoration(
+                  hintText: 'sk-ant-…',
+                  suffixIcon: IconButton(
+                    icon: Icon(hidden ? Icons.visibility : Icons.visibility_off),
+                    onPressed: () => set(() => hidden = !hidden),
+                  ),
+                ),
+              ),
+            ]),
+          ),
+          actions: [
+            TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Cancel')),
+            FilledButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Save')),
+          ],
+        ),
+      ),
+    );
+    if (ok == true) {
+      st.claudeApiKey = c.text;
+      await st.save();
+    }
+  }
+
   Future<void> _share(Report r) async {
     final f = await storage!.export(r);
     await SharePlus.instance.share(ShareParams(
@@ -133,6 +178,7 @@ class _HomeScreenState extends State<HomeScreen> {
         title: const Text('Tower Inspect – CSA reports'),
         actions: [
           TextButton.icon(onPressed: _import, icon: const Icon(Icons.download), label: const Text('Open report file')),
+          IconButton(tooltip: 'Settings', icon: const Icon(Icons.settings), onPressed: _settings),
           const SizedBox(width: 8),
         ],
       ),

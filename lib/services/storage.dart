@@ -170,12 +170,12 @@ class Storage {
     final name = 'photos/${uuid.v4()}.jpg';
     final f = fileOf(r, name);
     await f.parent.create(recursive: true);
-    final out = await _normalise(bytes);
+    final out = await normalisePhoto(bytes);
     await f.writeAsBytes(out);
     return name;
   }
 
-  static Future<Uint8List> _normalise(Uint8List bytes) async {
+  static Future<Uint8List> normalisePhoto(Uint8List bytes) async {
     final cmd = img.Command()
       ..decodeImage(bytes)
       ..bakeOrientation()

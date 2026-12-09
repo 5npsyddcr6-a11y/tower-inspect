@@ -45,6 +45,7 @@ dependencies:
   open_filex: ^5.0.0
   archive: ^4.7.1
   uuid: ^4.7.0
+  pdfrx: ^3.6.0
 
 dev_dependencies:
   flutter_test:
